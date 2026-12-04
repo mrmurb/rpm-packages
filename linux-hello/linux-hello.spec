@@ -3,8 +3,8 @@
 %global modulename linux_hello
 
 Name:           linux-hello
-Version:        0.1.1
-Release:        3%{?dist}
+Version:        0.1.2
+Release:        1%{?dist}
 Summary:        Windows Hello-style facial authentication for Linux using OpenCV and PAM
 
 License:        Apache-2.0 AND MIT
@@ -138,6 +138,9 @@ fi
 %ghost %verify(not md5 size mode mtime) %{_sharedstatedir}/selinux/%{selinuxtype}/active/modules/200/%{modulename}
 
 %changelog
+* Fri Dec 04 2026 Max Enelund <max@ig4.se> - 0.1.2-1
+- Update to 0.1.2
+
 * Tue Nov 10 2026 Max Enelund <max@ig4.se> - 0.1.1-3
 - Match the Unix socket file type in the SELinux file context
 
