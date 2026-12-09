@@ -3,7 +3,7 @@
 %global modulename linux_hello
 
 Name:           linux-hello
-Version:        0.1.2
+Version:        0.1.3
 Release:        1%{?dist}
 Summary:        Windows Hello-style facial authentication for Linux using OpenCV and PAM
 
@@ -138,6 +138,9 @@ fi
 %ghost %verify(not md5 size mode mtime) %{_sharedstatedir}/selinux/%{selinuxtype}/active/modules/200/%{modulename}
 
 %changelog
+* Wed Dec 09 2026 Max Enelund <max@ig4.se> - 0.1.3-1
+- Update to 0.1.3
+
 * Fri Dec 04 2026 Max Enelund <max@ig4.se> - 0.1.2-1
 - Update to 0.1.2
 
